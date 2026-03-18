@@ -1,5 +1,5 @@
 {
-  "name": "but-therefore",
+  "name": "ephemeral-empire",
   "description": "Storytelling constraint engine based on Trey Parker & Matt Stone's but/therefore rule. Ensures every piece of content has causal structure — not just a sequence of events. Works standalone or as an upstream validator for any content-generating skill.",
   "version": "1.0.0",
   "author": {

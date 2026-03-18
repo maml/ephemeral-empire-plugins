@@ -1,0 +1,15 @@
+{
+  "name": "ephemeral-empire",
+  "owner": {
+    "name": "Ephemeral Empire",
+    "url": "https://github.com/maml"
+  },
+  "plugins": [
+    {
+      "name": "but-therefore",
+      "source": "./but-therefore",
+      "description": "Storytelling constraint engine based on Trey Parker & Matt Stone's but/therefore rule. Ensures content has causal structure, not sequential listing. Works standalone or upstream of any content skill.",
+      "version": "1.0.0"
+    }
+  ]
+}
